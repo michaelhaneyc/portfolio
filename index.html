@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Michael Haney – Portfolio</title>
+  <meta name="description" content="Portfolio of games, 3D scenes, and interactive stories." />
+  <style>
+    :root{
+      --bg:#0b0d10;--card:#11151a;--ink:#e8eef6;--muted:#b0b8c3;--pop:#6dd6ff;--accent:#9bffaf;
+      --radius:18px;--shadow:0 10px 30px rgba(0,0,0,.35)
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:linear-gradient(180deg,#0b0d10 0%, #0e1116 100%);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    a{color:var(--pop);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:grid;gap:12px;align-items:center;grid-template-columns:auto 1fr auto}
+    .avatar{width:70px;height:70px;border-radius:50%;border:2px solid rgba(255,255,255,.08);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;background:linear-gradient(135deg,var(--pop),var(--accent));color:#0b0d10}
+    .title h1{font-size:28px;margin:0}
+    .title p{margin:2px 0 0;color:var(--muted)}
+    .links a{display:inline-block;margin-left:10px;padding:8px 12px;border-radius:999px;background:#141a22;border:1px solid rgba(255,255,255,.06)}
+
+    .hero{margin:28px 0;padding:20px 22px;border-radius:var(--radius);background:radial-gradient(80% 100% at 0% 0%, rgba(109,214,255,.15), transparent 60%),
+           radial-gradient(80% 120% at 100% 0%, rgba(155,255,175,.12), transparent 60%), var(--card);box-shadow:var(--shadow)}
+    .hero h2{margin:0 0 6px;font-size:24px}
+    .hero p{margin:0;color:var(--muted)}
+
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0}
+    .tab{padding:8px 12px;border-radius:999px;background:#151a22;border:1px solid rgba(255,255,255,.06);cursor:pointer;color:var(--muted);font:inherit}
+    .tab.active{background:linear-gradient(90deg, rgba(109,214,255,.2), rgba(155,255,175,.18));color:var(--ink);border-color:rgba(255,255,255,.14)}
+
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .thumb{position:relative;aspect-ratio:16/10;background:#0e1319;display:flex;align-items:center;justify-content:center}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .thumb iframe{width:100%;height:100%;border:0}
+    .placeholder{padding:16px;text-align:center;font-size:20px;font-weight:600}
+    .badge{position:absolute;top:10px;left:10px;z-index:1;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,.5);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.1);font-size:12px}
+    .body{padding:14px 14px 18px}
+    .body h3{margin:0 0 6px;font-size:18px}
+    .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+    .tag{font-size:12px;color:var(--muted);padding:4px 8px;border:1px solid rgba(255,255,255,.08);border-radius:999px}
+    .meta{margin-top:10px;color:var(--muted);font-size:14px}
+
+    .about{margin:40px 0 0;padding:22px;border-radius:var(--radius);background:var(--card);border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow)}
+    .about h2{margin:0 0 10px}
+    .about p{color:var(--muted);margin:0 0 10px}
+
+    footer{margin:36px 0 14px;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">MH</div>
+      <div class="title">
+        <h1>Michael Haney</h1>
+        <p>Game maker • Storyteller • Learning to code</p>
+      </div>
+      <nav class="links" aria-label="social links">
+        <a href="#about">About</a>
+        <a href="https://github.com/yourusername">GitHub</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Hi! I make games, stories, and strange 3D worlds.</h2>
+      <p>Below are the projects I've built while teaching myself to code. Click a card to open a project in its own tab.</p>
+    </section>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="tab" data-filter="p5" role="tab">p5.js</button>
+      <button class="tab" data-filter="other" role="tab">Other</button>
+    </div>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+
+    <section class="about" id="about">
+      <h2>About Me</h2>
+      <p>I'm Michael Haney. (Write 2-3 sentences about yourself here: where you study or work, and what you enjoy making.)</p>
+      <p>I started coding to build my own games. (Write about what you've learned and what you want to make next.)</p>
+      <p>Want to get in touch? Reach me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+    </section>
+
+    <footer>© <span id="y"></span> Michael Haney • Hosted on GitHub Pages</footer>
+  </div>
+
+<script>
+// ==== HOW TO ADD PROJECTS =====================================================
+// Each entry below becomes a card automatically.
+// type "p5"    shows the running project inside the card (embed = its web address)
+// type "other" shows an image (img) or just the title, and links to a page (link)
+// link: where clicking the card goes. For p5 projects it opens the embed address.
+// repo: the address of that project's own GitHub repository.
+// ==============================================================================
+const PROJECTS = [
+  {
+    title: "Swamptime Troubles",
+    type: "p5",
+    embed: "https://editor.p5js.org/michaelhaneyc/full/EPa8s3Xjv",
+    repo: "https://github.com/yourusername/swamptime-troubles",
+    desc: "A swamp-themed blackjack game.",
+    tags: ["p5.js", "game"]
+  },
+  {
+    title: "RUNIC: Magic for Everyone",
+    type: "p5",
+    embed: "https://editor.p5js.org/michaelhaneyc/full/4_L4GW7_n",
+    repo: "https://github.com/yourusername/runic",
+    desc: "A fantasy-themed culture jam game.",
+    tags: ["p5.js", "game", "satire"]
+  },
+  {
+    title: "Better Watch Out",
+    type: "p5",
+    embed: "https://editor.p5js.org/michaelhaneyc/full/W1OXlSFhj",
+    repo: "https://github.com/yourusername/better-watch-out",
+    desc: "A 3D scene of giant floating eyes.",
+    tags: ["3D", "A-Frame"]
+  },
+  {
+    title: "Frostbound",
+    type: "p5",
+    embed: "https://editor.p5js.org/michaelhaneyc/full/DTPmoDM2F",
+    repo: "https://github.com/yourusername/frostbound",
+    desc: "An adventure dice roller survival game.",
+    tags: ["p5.js", "game"]
+  },
+  {
+    title: "Moldywinks: A Goblin's Tale",
+    type: "other",
+    link: "moldywinks/index.html", // the published Twine file, saved as index.html in a folder named moldywinks
+    repo: "https://github.com/yourusername/moldywinks",
+    desc: "A text adventure made in Twee.",
+    tags: ["Twine", "story"]
+  }
+];
+
+// ===== RENDER ================================================================
+const grid = document.getElementById('grid');
+const tabs = document.querySelectorAll('.tab');
+document.getElementById('y').textContent = new Date().getFullYear();
+let currentFilter = 'all';
+
+function card(project){
+  const isP5 = project.type === 'p5';
+  const el = document.createElement('article');
+  el.className = 'card';
+
+  const thumb = document.createElement('div');
+  thumb.className = 'thumb';
+  const badge = document.createElement('span');
+  badge.className = 'badge';
+  badge.textContent = isP5 ? 'p5.js' : 'Story';
+  thumb.appendChild(badge);
+
+  if(isP5){
+    const ifr = document.createElement('iframe');
+    ifr.loading = 'lazy';
+    ifr.src = project.embed;
+    thumb.appendChild(ifr);
+  } else if(project.img){
+    const img = document.createElement('img');
+    img.src = project.img; img.alt = project.title;
+    thumb.appendChild(img);
+  } else {
+    const ph = document.createElement('div');
+    ph.className = 'placeholder';
+    ph.textContent = project.title;
+    thumb.appendChild(ph);
+  }
+
+  const body = document.createElement('div');
+  body.className = 'body';
+  const h3 = document.createElement('h3'); h3.textContent = project.title; body.appendChild(h3);
+  const meta = document.createElement('div'); meta.className = 'meta'; meta.textContent = project.desc || ''; body.appendChild(meta);
+
+  if(project.tags?.length){
+    const tags = document.createElement('div'); tags.className = 'tags';
+    project.tags.forEach(t=>{ const span=document.createElement('span'); span.className='tag'; span.textContent=t; tags.appendChild(span); });
+    body.appendChild(tags);
+  }
+
+  if(project.repo){
+    const links = document.createElement('div'); links.className = 'meta';
+    const play = document.createElement('a');
+    play.href = isP5 ? project.embed : project.link; play.target = '_blank'; play.textContent = 'Play';
+    const code = document.createElement('a');
+    code.href = project.repo; code.target = '_blank'; code.textContent = 'View code';
+    links.appendChild(play); links.appendChild(document.createTextNode(' • ')); links.appendChild(code);
+    body.appendChild(links);
+  }
+
+  el.appendChild(thumb); el.appendChild(body);
+  return el;
+}
+
+function render(){
+  grid.innerHTML = '';
+  PROJECTS.filter(p=> currentFilter==='all' || p.type===currentFilter)
+          .forEach(p=> grid.appendChild(card(p)));
+}
+
+render();
+
+// Tabs
+for(const t of tabs){
+  t.addEventListener('click', ()=>{
+    tabs.forEach(x=> x.classList.remove('active'));
+    t.classList.add('active');
+    currentFilter = t.dataset.filter;
+    render();
+  });
+}
+</script>
+</body>
+</html>
