@@ -1,41 +1,41 @@
-# portfolio
+# Michael's Portfolio
 
-## projects
+## Projects
 
 ### Frostbound: A Survival Story
 - This is an adventure game that was made inside p5.js where you are a scout whose ship just crashed on the coast of a remote island. You must explore the island for your crew, and hopefully, survive.
-- [Frostbound](https://michaelhaneyc.github.io/adventuregame/)
+- [Click Here to Play](https://michaelhaneyc.github.io/adventuregame/)
 
 ### Swamptime Troubles
 - This is an interactive experience to play blackjack in a swamp-themed setting. It was inspired by Luke Bell's song "Ragtime Troubles"
-- [Swamptime Troubles](https://michaelhaneyc.github.io/interactive-experience/)
+- [Click Here to Play](https://michaelhaneyc.github.io/interactive-experience/)
 
-### 3d model 
+### Charge On! 3D Model
+- A 3D Model in a VR world of a pair of eyes catching you in a "Made You Look" scenario. A playful callback to an inside joke with my professor for the class I made this in. Called "Charge On!" as a bit of a deceptive misnomer as part of the playful trick! Colors represented are UCF themed. 
+- [Click Here to View](https://michaelhaneyc.github.io/3d-model/)
+
+### Moldywinks: A Goblin's Tale
+- An interactive fiction game where you play as a quirky little goblin named Moldywinks going on a (mis)adventure!
+- [Click Here to Play](tbd)
+
+## Published Works
+
+### Professional Works
 - description
 - links
 
-### external project
+### Academic Works
 - description
 - links
 
-## published works
+# Resume
 
-### professional works
-- description
-- links
-
-### academic works
-- description
-- links
-
-# resume
-
-## education
+## Education
 - General Studies BA, University of South Florida, 2015-2019
 - Creative Writing BA, University of Central Florida, 2024-2026
 - Digital Media MA, University of Central Florida, 2026-Current
 
-## work history
+## Work History
 - job 1
 - job 2
 - job 3
