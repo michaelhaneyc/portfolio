@@ -7,15 +7,19 @@
 - [Click Here to Play](https://michaelhaneyc.github.io/adventuregame/)
 
 ### Swamptime Troubles
-- This is an interactive experience to play blackjack in a swamp-themed setting. It was inspired by Luke Bell's song "Ragtime Troubles"
+- This is an interactive experience to play blackjack in a swamp-themed setting. It was inspired by Luke Bell's song "Ragtime Troubles". Built using p5.js.
 - [Click Here to Play](https://michaelhaneyc.github.io/interactive-experience/)
 
 ### Charge On! 3D Model
-- A 3D Model in a VR world of a pair of eyes catching you in a "Made You Look" scenario. A playful callback to an inside joke with my professor for the class I made this in. Called "Charge On!" as a bit of a deceptive misnomer as part of the playful trick! Colors represented are UCF themed. 
+- A 3D Model in a VR world of a pair of eyes catching you in a "Made You Look" scenario. A playful callback to an inside joke with my professor for the class I made this in. Called "Charge On!" as a bit of a deceptive misnomer as part of the playful trick! Colors represented are UCF themed. Built using p5.js.
 - [Click Here to View](https://michaelhaneyc.github.io/3d-model/)
 
-### Moldywinks: A Goblin's Tale
-- An interactive fiction game where you play as a quirky little goblin named Moldywinks going on a (mis)adventure!
+### RUNIC: Magic for Everyone
+- description
+- link
+  
+### Moldywink: A Goblin's Tale
+- An interactive fiction game where you play as a quirky little goblin named Moldywink going on a (mis)adventure! Built using Twine.
 - [Click Here to Play](tbd)
 
 ## Published Works
