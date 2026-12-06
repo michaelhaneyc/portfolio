@@ -3,12 +3,12 @@
 ## projects
 
 ### Frostbound: A Survival Story
-- This is an adventure game that was made inside p5.js
+- This is an adventure game that was made inside p5.js where you are a scout whose ship just crashed on the coast of a remote island. You must explore the island for your crew, and hopefully, survive.
 - [Frostbound](https://michaelhaneyc.github.io/adventuregame/)
 
-### interactive experience
-- description
-- links
+### Swamptime Troubles
+- This is an interactive experience to play blackjack in a swamp-themed setting. It was inspired by Luke Bell's song "Ragtime Troubles"
+- [Swamptime Troubles](https://michaelhaneyc.github.io/interactive-experience/)
 
 ### 3d model 
 - description
