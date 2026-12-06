@@ -24,18 +24,21 @@
 
 ## Published Works
 
-### Professional Works
-- _The Isle of Dragons_ | Aegis Studios | Co-Author 
-- [A gazetteer For "Odyssey & Overlords", a gritty OSR fantasy setting](https://site.dmsguild.com/product/306212/The-Isle-of-Dragons?manufacturers_id=338)
+### _The Isle of Dragons_ | Aegis Studios | Co-Author 
+- A gazetteer For "Odyssey & Overlords", a gritty OSR fantasy setting.
+- [Click to View and Purchase](https://site.dmsguild.com/product/306212/The-Isle-of-Dragons?manufacturers_id=338)
 
-- _Armonía, The Isle of Eternal Harmony_ | Dungeon Masters Guild | Co-Author
-- [One of ten island adventures published in "Odyssey Anthology Volume II: At Thassa's Mercy" on the Dungeon Masters Guild. This anthology volume is a 3rd party resource for Dungeons & Dragons campaigns whether home-brew or in a game set in the Mythic Odysseys of Theros! ](https://site.dmsguild.com/product/328182/Odyssey-Anthology-Volume-II-At-Thassas-Mercy)
+### _Armonía, The Isle of Eternal Harmony_ | Dungeon Masters Guild | Co-Author
+- One of ten island adventures published in "Odyssey Anthology Volume II: At Thassa's Mercy" on the Dungeon Masters Guild. This anthology volume is a 3rd party resource for Dungeons & Dragons campaigns whether home-brew or in a game set in the Mythic Odysseys of Theros!
+- ](https://site.dmsguild.com/product/328182/Odyssey-Anthology-Volume-II-At-Thassas-Mercy)
 
-- Salt-Crusted Wounds | Dungeon Masters Guild | Author
-- [Salt-Crusted Wounds is an adventure for a Dungeons and Dragons game either to be played standalone or embedded in a larger home-brew campaign. ](https://site.dmsguild.com/product/324399/SaltCrusted-Wounds)
+### Salt-Crusted Wounds | Dungeon Masters Guild | Author
+- Salt-Crusted Wounds is an adventure for a Dungeons and Dragons game either to be played standalone or embedded in a larger home-brew campaign.
+- [Click to View and Purchase](https://site.dmsguild.com/product/324399/SaltCrusted-Wounds)
 
-- The Uncaged Anthologies, Volumes 1-4 | Dungeon Masters Guild | Co-Editor
-- [Uncaged is a collection of myth- and folklore-themed adventures written for Dungeons & Dragons 5th Edition. Each original adventure subverts tropes around a female mythological creature or monster including hags, harpies, medusas, and much, much more. ](https://site.dmsguild.com/browse.php?author=Uncaged%20Authors)
+### The Uncaged Anthologies, Volumes 1-4 | Dungeon Masters Guild | Co-Editor
+- Uncaged is a collection of myth- and folklore-themed adventures written for Dungeons & Dragons 5th Edition. Each original adventure subverts tropes around a female mythological creature or monster including hags, harpies, medusas, and much, much more.
+- [Click to View and Purchase](https://site.dmsguild.com/browse.php?author=Uncaged%20Authors)
 
 ### Academic Works
 - Info to Come
