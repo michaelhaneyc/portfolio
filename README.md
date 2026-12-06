@@ -1,5 +1,8 @@
 # Michael's Portfolio
 
+## About Me
+"My name is Michael Haney. I work at UCF as a Graduate Admissions Coordinator for the Nicholson School of Communication and Media, where I am also attending to obtain my Master's in Digital Media. I build interactive stories, programming, and games inspired by myth, folklore, and tabletop RPGs.
+
 ## Projects
 
 ### Frostbound: A Survival Story
