@@ -20,7 +20,7 @@
   
 ### Moldywink: A Goblin's Tale
 - An interactive fiction game where you play as a quirky little goblin named Moldywink going on a (mis)adventure! Built using Twine.
-- [Click Here to Play](tbd)
+- [Click Here to Play](https://michaelhaneyc.github.io/interactivefictionstory/)
 
 ## Published Works
 
