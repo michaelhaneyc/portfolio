@@ -1,0 +1,138 @@
+---
+---
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+
+@import "{{ site.theme }}";
+
+/* ===== Color palette (change these to restyle everything) ===== */
+$night: #140f22;
+$parchment: #eadfc4;
+$gold: #d4af37;
+$ember: #e07a3f;
+$mist: #a99bc9;
+
+/* ===== Page background: deep twilight with faint "stars" ===== */
+body {
+  background-color: $night;
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(120, 90, 200, 0.25), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(212, 175, 55, 0.12), transparent 40%),
+    radial-gradient(1px 1px at 30px 40px, #fff8, transparent),
+    radial-gradient(1px 1px at 120px 90px, #fff6, transparent),
+    radial-gradient(1.5px 1.5px at 200px 20px, #ffe9a8aa, transparent);
+  background-size: auto, auto, 220px 160px, 220px 160px, 220px 160px;
+  background-attachment: fixed;
+  color: $parchment;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cinzel', Georgia, serif;
+  color: $gold;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
+}
+
+header h1 {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+section h1 {
+  font-size: 34px;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.5);
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+section h2 {
+  font-size: 26px;
+  color: $ember;
+  text-shadow: 0 0 12px rgba(224, 122, 63, 0.35);
+}
+
+section h3 {
+  font-size: 20px;
+  color: $parchment;
+  text-shadow: none;
+  border-left: 4px solid $gold;
+  padding-left: 12px;
+  margin-top: 28px;
+}
+
+/* ===== Text and links ===== */
+p, li, td, th, strong, header p, footer p, small {
+  color: $parchment;
+}
+
+strong { color: $gold; }
+
+a, a:visited {
+  color: $mist;
+  text-decoration: none;
+  border-bottom: 1px dotted $mist;
+}
+
+a:hover {
+  color: $gold;
+  border-bottom-color: $gold;
+}
+
+header h1 a, header h1 a:visited {
+  color: $gold;
+  border-bottom: none;
+}
+
+/* ===== "Click Here to Play" links become glowing buttons ===== */
+section ul li a[href*="github.io"],
+section ul li a[href*="dmsguild"] {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 16px;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: $night;
+  background: linear-gradient(180deg, #f0cf6a, $gold);
+  border: 1px solid #8a6d1a;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+section ul li a[href*="github.io"]:hover,
+section ul li a[href*="dmsguild"]:hover {
+  color: $night;
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.7);
+}
+
+/* ===== Project descriptions look like little scrolls ===== */
+section ul {
+  background: rgba(234, 223, 196, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 8px;
+  padding: 14px 20px 14px 30px;
+}
+
+/* ===== Headshot ===== */
+header img {
+  border-radius: 50%;
+  border: 3px solid $gold;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+  max-width: 200px;
+}
+
+/* ===== Resume tables ===== */
+table, th, td {
+  border-color: rgba(212, 175, 55, 0.25);
+}
+
+hr { background: rgba(212, 175, 55, 0.4); }
+
+footer p, footer small, footer a { color: $mist; }
