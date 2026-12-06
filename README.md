@@ -30,7 +30,7 @@
 
 ### _Armonía, The Isle of Eternal Harmony_ | Dungeon Masters Guild | Co-Author
 - One of ten island adventures published in "Odyssey Anthology Volume II: At Thassa's Mercy" on the Dungeon Masters Guild. This anthology volume is a 3rd party resource for Dungeons & Dragons campaigns whether home-brew or in a game set in the Mythic Odysseys of Theros!
-- [(https://site.dmsguild.com/product/328182/Odyssey-Anthology-Volume-II-At-Thassas-Mercy)
+- [Click to View and Purchase](https://site.dmsguild.com/product/328182/Odyssey-Anthology-Volume-II-At-Thassas-Mercy)
 
 ### Salt-Crusted Wounds | Dungeon Masters Guild | Author
 - Salt-Crusted Wounds is an adventure for a Dungeons and Dragons game either to be played standalone or embedded in a larger home-brew campaign.
