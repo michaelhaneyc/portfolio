@@ -15,8 +15,8 @@
 - [Click Here to View](https://michaelhaneyc.github.io/3d-model/)
 
 ### RUNIC: Magic for Everyone
-- description
-- link
+- A culture jam game critiquing tech bro billionaires with a fantasy twist. In this game, you play a newly hired spelltech at a company ran by a man pretending to be the most powerful wizard in the realm. He, of course, is taking all the credit from you and your magic. Spend the first week a work navigating new, magical product launches! Made in p5.js.
+- [Click Here to Play](https://michaelhaneyc.github.io/culturejamgame/)
   
 ### Moldywink: A Goblin's Tale
 - An interactive fiction game where you play as a quirky little goblin named Moldywink going on a (mis)adventure! Built using Twine.
